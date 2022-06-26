@@ -1,19 +1,18 @@
 Step 1: 
-You must follow the base guide for setting up the bank
+* You must follow the base guide for setting up the bank
 
 Step 2: 
-You need to also edit 
-You need to add your domain and ip address to server_name
+* You need to also edit 
+* You need to add your domain and ip address to server_name
 
 Step 3:
-Once bank it setup the user will need to use certbot to add a domain
-How to add certbot
-https://certbot.eff.org/instructions?ws=nginx&os=ubuntufocal
+* Once bank it setup the user will need to use certbot to add a domain
+* How to add certbot https://certbot.eff.org/instructions?ws=nginx&os=ubuntufocal
 
 Step 4:
-After they finish setting up the domain and likely ssl they will need to edit the nginx file.
-Remove listen 80 default_server; from the top server section if it is still there
-They will need to remove the bottom server settings that certbot setup and replace it with 
+* After they finish setting up the domain and likely ssl they will need to edit the nginx file.
+* Remove listen 80 default_server; from the top server section if it is still there
+* They will need to remove the bottom server settings that certbot setup and replace it with 
 
 ```
 server {
